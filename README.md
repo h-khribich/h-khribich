@@ -1,35 +1,33 @@
-## Bonjour ! Je suis Hamza Khribich 👋
+## Bonjour ! Je suis Hamza Khribich
 
-**Ingénieur QA Automatisation | CI/CD**
+### **QA Automation Engineer · ISTQB Foundation**
 
-Certifié **ISTQB** Fondation, je suis un ingénieur QA Automatisation spécialisé dans l'amélioration continue de la qualité logicielle. M'appuyant sur mon bagage en développement web (JavaScript, TypeScript, React), je conçois et maintiens des suites de tests **automatisés** (E2E, intégration, régression). 
+Je conçois des suites de tests automatisés (E2E, API, régression) et je les intègre aux pipelines CI/CD pour que chaque livraison soit vérifiée automatiquement. Ancien développeur front-end (JavaScript, TypeScript, React), je lis et écris du code au quotidien avec les équipes de développement.
 
-J'étends actuellement mon périmètre technique vers les tests de performance et de sécurité afin de garantir la qualité logicielle dans des pipelines de déploiement rapides, robustes et sécurisés.
+#### Compétences
 
-<!-- 
-!!! TO DO !!!
-ETEINDRE CE PORTFOLIO: Découvrez mon [portfolio !](https://portfolio-2cs.pages.dev/#) AJOUTER PORTFOLIO QA AUTO
--->
+- **Automatisation des tests** : E2E, API et régression avec Cypress et Playwright
+- **CI/CD** : intégration des tests dans GitLab CI et GitHub Actions, conteneurisation avec Docker
+- **Performance** : tests de charge k6 avec seuils de réussite (taux d'erreur, temps de réponse)
+- **Qualité et sécurité** : analyse statique et scan de vulnérabilités (SonarQube, Snyk, Trivy, CodeQL), tests XSS
+- **Méthode** : stratégie de test basée sur les risques, Agile/Scrum
 
-## 🎯 Ce que je fais
+#### Projets
 
-- **Automatisation de tests :** Conception et implémentation de tests E2E, API et de régression avec _Cypress_ et _Playwright_
-- **Intégration CI/CD :** Configuration, conteneurisation et suivi des exécutions automatisées via _GitLab CI_, _GitHub Actions_ et _Docker_
-- **Performance et Charge :** Évaluation des temps de réponse et simulation de trafic utilisateur (_k6_)
-- **Qualité et Sécurité :** Intégration d'outils d'analyse statique (_SonarQube_, _Snyk_) pour maîtriser la dette technique et les vulnérabilités
-- **Collaboration :** Analyse des exigences, documentation des anomalies et débogage en lien direct avec les équipes de développement
-- **Méthodologie Agile :** Intégration des pratiques de test au sein de sprints Scrum
+| Projet | Contexte |
+|---|---|
+| [Eco-Bliss-Bath](lien) | Tests Cypress/TypeScript : API, fonctionnels, smoke et sécurité (XSS) |
+| [Cocktail App](lien) | Tests E2E Cypress (parcours admin et public), tests backend, CI GitHub Actions, Docker |
+| [MicroCRM](https://gitlab.com/h-khribich/p6-devops) *(GitLab)* | Pipeline complet : Sonar, Trivy, semantic-release, Kubernetes/Helm, test de charge k6, monitoring ELK |
+| [DataShare](lien) | Tests unitaires et d'intégration NestJS, parcours critique Cypress |
 
-## 🗂 Langages & Outils
+#### Outils
 
-**QA & DevOps :**
 [<img alt="Cypress" title="Cypress" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg" width="30px"/>](https://www.cypress.io/)
 [<img alt="Playwright" title="Playwright" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="30px"/>](https://playwright.dev/)
 [<img alt="GitLab" title="GitLab" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="30px"/>](https://about.gitlab.com/)
 [<img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30px"/>](https://www.docker.com/)
 [<img alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="30px"/>](https://git-scm.com/)
-
-**Développement :**
 [<img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" width="30px"/>](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [<img alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="30px"/>](https://www.typescriptlang.org/)
 [<img alt="NodeJS" title="NodeJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="30px"/>](https://nodejs.org/)
@@ -37,9 +35,5 @@ ETEINDRE CE PORTFOLIO: Découvrez mon [portfolio !](https://portfolio-2cs.pages.
 
 <br />
 
-N'hésitez pas à me contacter => hamza.khribich@gmail.com \
-LinkedIn: https://www.linkedin.com/in/hamzakhribich/
-
+📫 hamza.khribich@gmail.com · [LinkedIn](https://www.linkedin.com/in/hamzakhribich/) · [GitLab](https://gitlab.com/h-khribich)
 <br />
-
-#QA #TestAutomation # DevOps #Cypress #Playwright #CICD #GitLab #JavaScript #TypeScript #Docker #Kubernetes
