@@ -2,7 +2,10 @@
 
 ### **QA Automation Engineer · ISTQB Foundation**
 
-Je conçois des suites de tests automatisés (E2E, API, régression) et je les intègre aux pipelines CI/CD pour que chaque livraison soit vérifiée automatiquement. Ancien développeur front-end (JavaScript, TypeScript, React), je lis et écris du code au quotidien avec les équipes de développement.
+Ingénieur QA Automatisation avec une première expérience de développeur Front-End (React/TypeScript). Je conçois des architectures de tests end-to-end maintenables (Cypress, Playwright) et j'automatise leur exécution dans des pipelines CI/CD (GitLab CI, GitHub Actions, Docker, Kubernetes).
+
+Certifié ISTQB Foundation et actuellement en fin de cursus Master Expert Développement Logiciel. <br>
+**Mobile en France — Disponible en CDI à partir de mars 2027.**
 
 #### Compétences
 
@@ -16,10 +19,9 @@ Je conçois des suites de tests automatisés (E2E, API, régression) et je les i
 
 | Projet | Contexte |
 |---|---|
-| [Eco-Bliss-Bath](lien) | Tests Cypress/TypeScript : API, fonctionnels, smoke et sécurité (XSS) |
-| [Cocktail App](lien) | Tests E2E Cypress (parcours admin et public), tests backend, CI GitHub Actions, Docker |
+| [Eco-Bliss-Bath](https://github.com/h-khribich/hamzakhribich_p10_10_25) | Tests Cypress/TypeScript : API, fonctionnels, smoke et sécurité (XSS) |
 | [MicroCRM](https://gitlab.com/h-khribich/p6-devops) *(GitLab)* | Pipeline complet : Sonar, Trivy, semantic-release, Kubernetes/Helm, test de charge k6, monitoring ELK |
-| [DataShare](lien) | Tests unitaires et d'intégration NestJS, parcours critique Cypress |
+| [DataShare](https://github.com/h-khribich/p3-devops) | Tests unitaires et d'intégration NestJS, parcours critique Cypress |
 
 #### Outils
 
